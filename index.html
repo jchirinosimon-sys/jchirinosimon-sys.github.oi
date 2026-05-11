@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sinergia - Conecta con el mundo del cbtis</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="login-container">
+        <div class="login-card">
+            <div class="logo-section">
+                <h1 class="logo">Sinergia</h1>
+                <p class="tagline">Conecta con el mundo del cbtis<P >
+                    creadores:JOSE MARTIN Y VLADEMIR
+                </p>
+            </div>
+
+            <!-- Formulario de Login -->
+            <form id="loginForm" class="form-container active-form">
+                <h2>Inicia Sesión</h2>
+                <div class="form-group">
+                    <input type="email" id="loginEmail" placeholder="Correo electrónico" required>
+                </div>
+                <div class="form-group">
+                    <input type="password" id="loginPassword" placeholder="Contraseña" required>
+                </div>
+                <button type="submit" class="btn-submit">
+                    <span class="btn-text">Iniciar Sesión</span>
+                    <span class="loader"></span>
+                </button>
+                <p class="form-switch">
+                    ¿No tienes cuenta? <a href="#" onclick="toggleForm(event)">Regístrate aquí</a>
+                </p>
+            </form>
+
+            <!-- Formulario de Registro -->
+            <form id="registerForm" class="form-container">
+                <h2>Crear Cuenta</h2>
+                <div class="form-row">
+                    <div class="form-group half">
+                        <input type="text" id="registerFirstName" placeholder="Nombre" required>
+                    </div>
+                    <div class="form-group half">
+                        <input type="text" id="registerLastName" placeholder="Apellido" required>
+                    </div>
+                </div>
+                <div class="form-group">
+                    <input type="email" id="registerEmail" placeholder="Correo electrónico" required>
+                </div>
+                <div class="form-group">
+                    <input type="password" id="registerPassword" placeholder="Contraseña" required>
+                </div>
+                <div class="form-group">
+                    <input type="password" id="registerConfirmPassword" placeholder="Confirmar contraseña" required>
+                </div>
+                <button type="submit" class="btn-submit">
+                    <span class="btn-text">Registrarse</span>
+                    <span class="loader"></span>
+                </button>
+                <p class="form-switch">
+                    ¿Ya tienes cuenta? <a href="#" onclick="toggleForm(event)">Inicia sesión aquí</a>
+                </p>
+            </form>
+        </div>
+
+        <!-- Sección informativa -->
+        <div class="info-section">
+            <h2>Bienvenido a Sinergia</h2>
+            <div class="features">
+                <div class="feature">
+                    <div class="feature-icon">👥</div>
+                    <h3>Conecta</h3>
+                    <p>Encuentra amigos y crea conexiones significativas</p>
+                </div>
+                <div class="feature">
+                    <div class="feature-icon">💬</div>
+                    <h3>Comparte</h3>
+                    <p>Expresa tus ideas y momentos con tu comunidad</p>
+                </div>
+                <div class="feature">
+                    <div class="feature-icon">🌟</div>
+                    <h3>Crece</h3>
+                    <p>Desarrollo personal a través de interacciones significativas</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Notificación de animación -->
+    <div id="notificationContainer" class="notification-container"></div>
+
+    <script src="script.js"></script>
+</body>
+</html>

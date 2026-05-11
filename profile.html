@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sirnergia - Perfil</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body class="profile-page">
+    <header class="header">
+        <div class="header-container">
+            <h1 class="header-logo">Sirnergia</h1>
+            <div class="header-search">
+                <input type="text" placeholder="Buscar en Sirnergia...">
+                <button>🔍</button>
+            </div>
+            <div class="header-user">
+                <div id="headerAvatar" class="profile-avatar-small">👤</div>
+                <a id="backToFeedBtn" href="main.html" class="btn-secondary">← Feed</a>
+                <span id="userName"></span>
+                <button id="logoutBtn" class="btn-logout">Cerrar sesión</button>
+            </div>
+        </div>
+    </header>
+
+    <div class="main-content">
+        <aside class="sidebar">
+            <div class="sidebar-card">
+                <h3>Mi perfil</h3>
+                <div class="profile-preview">
+                    <div id="userProfileAvatar" class="profile-avatar">👤</div>
+                    <p id="userProfileName" class="profile-name">Nombre Apellido</p>
+                    <p id="userProfileBio" class="profile-bio">Tu biografía aparece aquí.</p>
+                    <p class="profile-meta"><strong>Publicaciones:</strong> <span id="userProfilePostsCount">0</span></p>
+                    <p class="profile-meta"><strong>Amigos:</strong> <span id="userProfileFriendsCount">0</span></p>
+                    <p class="profile-meta"><strong>Registrado:</strong> <span id="userProfileJoined">--</span></p>
+                    <a href="customize-profile.html" class="btn-secondary profile-avatar-btn">Personalizar perfil</a>
+                </div>
+            </div>
+
+            <div class="sidebar-card">
+                <h3>Opciones</h3>
+                <ul class="quick-links">
+                    <li><a href="main.html">🏠 Volver al feed</a></li>
+                    <li><a href="chat.html">💬 Chats</a></li>
+                    <li><a href="customize-profile.html">Personalizar perfil</a></li>
+                    <li><a href="#profileFriendsCard">👥 Ver amigos</a></li>
+                    <li><a href="#profilePostsContainer">📝 Mis publicaciones</a></li>
+                </ul>
+            </div>
+        </aside>
+
+        <section class="feed">
+            <div id="profileFriendsCard" class="profile-header-card">
+                <h2>Mis amigos</h2>
+                <p>Aquí aparecen las personas que ya tienes agregadas.</p>
+                <div id="profileFriendsList" class="friends-list"></div>
+            </div>
+
+            <div class="profile-header-card">
+                <h2>Mis publicaciones</h2>
+                <p>Estas son todas las publicaciones que has creado.</p>
+            </div>
+
+            <div id="profilePostsContainer" class="posts-container"></div>
+        </section>
+
+        <aside class="sidebar-right">
+            <div class="sidebar-card">
+                <h3>Consejos</h3>
+                <p>Tu foto, nombre, biografía y lista de amigos aparecerán en las zonas principales de tu cuenta.</p>
+            </div>
+        </aside>
+    </div>
+
+    <div id="notificationContainer" class="notification-container"></div>
+    <script src="script.js"></script>
+</body>
+</html>

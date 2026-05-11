@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sinergia - Tu Red Social</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body class="main-page">
+    <header class="header">
+        <div class="header-container">
+            <h1 class="header-logo">Sinergia</h1>
+            <div class="header-search">
+                <input type="text" placeholder="Buscar en Sirnergia...">
+                <button>🔍</button>
+            </div>
+            <div class="header-user">
+                <div id="headerAvatar" class="profile-avatar-small">👤</div>
+                <span id="userName"></span>
+                <button id="logoutBtn" class="btn-logout">Cerrar sesión</button>
+            </div>
+        </div>
+    </header>
+
+    <div class="main-content">
+        <aside class="sidebar">
+            <div class="sidebar-card">
+                <h3>Mi perfil</h3>
+                <div class="profile-preview">
+                    <div id="sidebarProfileAvatar" class="profile-avatar">👤</div>
+                    <p id="profileName"></p>
+                    <a href="profile.html" class="btn-secondary">Ver perfil</a>
+                </div>
+            </div>
+
+            <div class="sidebar-card">
+                <h3>Acciones rápidas</h3>
+                <ul class="quick-links">
+                    <li><a href="chat.html">💬 Chats</a></li>
+                    <li><a href="profile.html">👥 Mi perfil</a></li>
+                    <li><a href="#" onclick="return false;">🔔 Notificaciones</a></li>
+                    <li><a href="#" onclick="return false;">⚙️ Configuración</a></li>
+                </ul>
+            </div>
+        </aside>
+
+        <section class="feed">
+            <div class="post-creator">
+                <div class="post-creator-header">
+                    <div id="composerAvatar" class="profile-avatar-small">👤</div>
+                    <input type="text" placeholder="¿En qué estás pensando?" id="postInput">
+                </div>
+
+                <div id="photoPreview" class="photo-preview hidden"></div>
+
+                <div class="post-creator-footer">
+                    <input type="file" id="fileInput" multiple accept="image/*" style="display: none;">
+                    <button id="photoBtn" class="post-option">📸 Foto</button>
+                    <button class="post-option">😊 Emoción</button>
+                    <button class="post-option">📍 Ubicación</button>
+                    <button id="publishBtn" class="btn-submit">Publicar</button>
+                </div>
+            </div>
+
+            <div id="postsContainer" class="posts-container"></div>
+
+            <article class="post fade-in">
+                <div class="post-header">
+                    <div class="post-avatar">👤</div>
+                    <div class="post-info">
+                        <h4>Sirnergia</h4>
+                        <p class="post-time">Hace 2 horas</p>
+                    </div>
+                </div>
+                <p class="post-content">¡Bienvenido a Sirnergia! Esta es una plataforma para conectar, compartir y crecer juntos.</p>
+                <div class="post-actions">
+                    <button class="action-btn">👍 Me gusta</button>
+                    <button class="action-btn">💬 Comentar</button>
+                    <button class="action-btn">↗️ Compartir</button>
+                </div>
+            </article>
+        </section>
+
+        <aside class="sidebar-right">
+            <div class="sidebar-card">
+                <h3>Amigos sugeridos</h3>
+                <div id="suggestedFriendsContainer" class="suggest-users"></div>
+            </div>
+
+            <div class="sidebar-card">
+                <h3>Tendencias</h3>
+                <ul class="trends">
+                    <li><a href="#">#TecnologiaSirnergia</a></li>
+                    <li><a href="#">#ConexionesSignificativas</a></li>
+                    <li><a href="#">#CrecimientoPersonal</a></li>
+                    <li><a href="#">#ComunidadSirnergia</a></li>
+                </ul>
+            </div>
+        </aside>
+    </div>
+
+    <div id="notificationContainer" class="notification-container"></div>
+
+    <script src="script.js"></script>
+</body>
+</html>
